@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/third"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/green"
+        android:paddingTop="18dp"
+        app:title="Math Practice"
+        app:titleTextColor="@color/white" />
+
+    <Button
+        android:id="@+id/buttonAdd"
+        android:layout_width="250dp"
+        android:layout_height="75dp"
+        android:layout_marginTop="60dp"
+        android:backgroundTint="@color/green"
+        android:text="ADDITION"
+        android:textColor="@color/white"
+        android:textSize="25sp" />
+
+    <Button
+        android:id="@+id/buttonSub"
+        android:layout_width="250dp"
+        android:layout_height="75dp"
+        android:layout_marginTop="20dp"
+        android:text="SUBTRACTION"
+        android:textColor="@color/white"
+        android:textSize="25sp"
+        android:backgroundTint="@color/green"/>
+
+    <Button
+        android:id="@+id/buttonMulti"
+        android:layout_width="250dp"
+        android:layout_height="75dp"
+        android:layout_marginTop="20dp"
+        android:text="MULTIPLICATION"
+        android:textColor="@color/white"
+        android:textSize="25sp"
+        android:backgroundTint="@color/green"/>
+
+    <Button
+        android:id="@+id/buttonDivide"
+        android:layout_width="250dp"
+        android:layout_height="75dp"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="@color/green"
+        android:text="DIVISION"
+        android:textColor="@color/white"
+        android:textSize="25sp" />
+
+
+
+</LinearLayout>

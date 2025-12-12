@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Background color of the shape (fill color) -->
+    <solid android:color="@android:color/white" />
+
+    <!-- Border -->
+    <stroke
+        android:width="2dp"
+        android:color="@color/material_dynamic_secondary50"/>  <!-- Use your defined blue color -->
+
+    <!-- Corners -->
+    <corners android:radius="12dp" /> <!-- Adjust corner radius as needed -->
+
+    <!-- Optional: Padding inside the border -->
+    <!-- This padding will apply to both TextView and EditText -->
+    <!-- Adjust as needed, or remove if you want to set padding on views directly -->
+    <padding
+        android:left="10dp"
+        android:top="10dp"
+        android:right="10dp"
+        android:bottom="10dp" />
+
+</shape>
